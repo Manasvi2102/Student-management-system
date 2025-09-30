@@ -1,0 +1,160 @@
+/* Dark Background */
+.dark-ui {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+/* Sections Dark Background */
+.dark-background {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+/* Gray Cards */
+.gray-card {
+  background-color: #2a2a2a;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gray-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+}
+
+/* Hover Animation for Cards */
+.hover-animate {
+  transition: all 0.3s ease;
+}
+
+/* Buttons */
+.btn-contrast {
+  background-color: #6c63ff;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 20px;
+  transition: all 0.3s ease;
+}
+
+.btn-contrast:hover {
+  background-color: #5750d1;
+  transform: scale(1.05);
+  color: #fff;
+}
+
+/* Input Fields Dark Theme */
+.dark-input {
+  background-color: #1e1e1e;
+  border: 1px solid #444;
+  color: #e0e0e0;
+  border-radius: 8px;
+  padding: 10px 15px;
+  transition: all 0.3s ease;
+}
+
+.dark-input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 8px rgba(108, 99, 255, 0.5);
+  outline: none;
+}
+
+/* Animated Input Effect */
+.animated-input {
+  transition: all 0.3s ease;
+}
+
+.animated-input:focus {
+  transform: scale(1.02);
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+/* Hero Image */
+.hero-img {
+  width: 95%;
+  max-height: 650px;
+  object-fit: cover;
+}
+
+/* Contact Card */
+/* Contact Card */
+.contact-card {
+  background-color: #2a2a2a; /* Dark card */
+  border-radius: 15px;
+  padding: 1rem;
+}
+
+/* Dark Inputs */
+.dark-input {
+  background-color: #1e1e1e; /* dark input background */
+  border: 1px solid #444; /* subtle border */
+  color: #e0e0e0; /* text color */
+  border-radius: 8px;
+  padding: 10px 15px;
+  transition: all 0.3s ease;
+}
+
+.dark-input::placeholder {
+  color: #999; /* placeholder color */
+}
+
+.dark-input:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 8px rgba(108, 99, 255, 0.5);
+  outline: none;
+}
+
+/* Button */
+.btn-contrast {
+  background-color: #6c63ff;
+  color: #fff;
+  border-radius: 8px;
+  padding: 12px 0;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-contrast:hover {
+  background-color: #5750d1;
+  transform: scale(1.05);
+}
+
+/* Dark Gray Cards */
+.gray-card {
+  background-color: #2b2b2b !important;   /* Solid dark gray */
+  border: 1px solid #444;
+  border-radius: 16px;
+  color: #f1f1f1;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.gray-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.7);
+}
+
+/* Card Title */
+.gray-card .card-title {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Card Text */
+.gray-card .card-text {
+  color: #d1d1d1;
+}
+
+/* Contact Card bhi same theme */
+.contact-card {
+  background-color: #2b2b2b !important;
+  border: 1px solid #444;
+  border-radius: 16px;
+  color: #f1f1f1;
+}

@@ -1,0 +1,308 @@
+/* Background */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #1e3c72, #2a5298, #ff9800);
+  background-size: 200% 200%;
+  animation: gradientShift 8s ease infinite;
+  padding: 20px;
+}
+
+/* Card - lighter background for better contrast */
+.auth-card {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 400px;
+  padding: 35px 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.25);
+  animation: fadeIn 0.8s ease-in-out;
+  text-align: center;
+  color: #222; /* Dark text */
+}
+
+.auth-title {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  color: #1e3c72;
+}
+
+.auth-subtitle {
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Floating label form */
+.form-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  background: transparent;
+  color: #222;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #1e3c72;
+  box-shadow: 0 0 8px rgba(30, 60, 114, 0.2);
+}
+
+/* Floating labels */
+.floating-label label {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  color: #666;
+  font-size: 14px;
+  pointer-events: none;
+  transition: 0.3s ease;
+  padding: 0 4px;
+}
+
+.floating-label input:focus + label,
+.floating-label input:not(:placeholder-shown) + label {
+  top: -8px;
+  left: 10px;
+  font-size: 12px;
+  color: #ff9800;
+}
+
+/* Button */
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #ff9800;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.auth-btn:hover {
+  background: #e68900;
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+}
+
+/* Switch */
+.auth-switch {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #333;
+}
+
+.auth-switch a {
+  color: #1e3c72;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+/* Error */
+.error-text {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+/* Background */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(120deg, #1e3c72, #2a5298, #ff9800);
+  background-size: 200% 200%;
+  animation: gradientShift 8s ease infinite;
+  padding: 20px;
+}
+
+/* Card */
+.auth-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(6px);
+  border-radius: 16px;
+  max-width: 400px;
+  width: 100%;
+  padding: 40px 30px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.25);
+  text-align: center;
+  animation: fadeIn 0.8s ease-in-out;
+  color: #222;
+}
+
+.auth-title {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  color: #1e3c72;
+}
+
+.auth-subtitle {
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+  color: #444;
+}
+
+/* Floating label form */
+.form-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  background: transparent;
+  color: #222;
+  outline: none;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #1e3c72;
+  box-shadow: 0 0 8px rgba(30, 60, 114, 0.2);
+}
+
+/* Floating labels */
+.floating-label label {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  color: #666;
+  font-size: 14px;
+  pointer-events: none;
+  transition: 0.3s ease;
+  padding: 0 4px;
+}
+
+.floating-label input:focus + label,
+.floating-label input:not(:placeholder-shown) + label {
+  top: -8px;
+  left: 10px;
+  font-size: 12px;
+  color: #ff9800;
+}
+
+/* Buttons */
+.auth-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #ff9800;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+}
+
+.auth-btn:hover {
+  background: #e68900;
+  transform: scale(1.03);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+}
+
+/* Google button */
+.google-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: none;
+  background: #fff;
+  color: #555;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.google-btn:hover {
+  background: #f1f1f1;
+  transform: scale(1.02);
+}
+
+.google-icon {
+  display: inline-block;
+  margin-right: 10px;
+  font-weight: bold;
+  color: #db4437; /* Google red */
+}
+
+/* Switch text */
+.auth-switch {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #333;
+}
+
+.auth-switch a {
+  color: #1e3c72;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-switch a:hover {
+  text-decoration: underline;
+}
+
+/* Error text */
+.error-text {
+  color: #ff4d4d;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

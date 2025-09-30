@@ -1,0 +1,388 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #f9fafb;
+  margin: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Profile */
+.profile-header {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.profile-pic {
+  border-radius: 50%;
+  margin-right: 20px;
+  border: 3px solid white;
+}
+
+/* Stats */
+.stats-section {
+  margin-bottom: 30px;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+}
+.stat-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.stat-card h3 {
+  font-size: 2rem;
+  color: #2563eb;
+}
+
+/* Manage Students */
+.students {
+  margin-bottom: 30px;
+}
+.add-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.add-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  flex: 1;
+}
+.add-form button {
+  padding: 10px 16px;
+  background: #2563eb;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+}
+.add-form button:hover {
+  background: #1d4ed8;
+}
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.students-table th, .students-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+.students-table input {
+  border: none;
+  background: transparent;
+  text-align: center;
+}
+.students-table button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.highlight-row {
+  background: #d1fae5 !important;
+  transition: background 0.5s ease;
+}
+
+/* Courses */
+.courses ul {
+  list-style: none;
+  padding: 0;
+}
+.courses li {
+  background: #e0f2fe;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+/* Assignments */
+.assignments .assignment-card {
+  background: #fef9c3;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+/* Messages */
+.messages .message-card {
+  background: #f3f4f6;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+/* Announcements */
+.announcements ul {
+  list-style: none;
+  padding: 0;
+}
+.announcements li {
+  background: #fee2e2;
+  margin: 8px 0;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+/* Footer */
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  padding: 20px;
+  background: #111827;
+  color: #d1d5db;
+  border-radius: 8px;
+}
+/* Background */
+.dashboard-bg {
+  background: #f9fafc;
+  min-height: 100vh;
+  padding: 20px 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Profile */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+/* Stats */
+.stats-section {
+  margin-bottom: 30px;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+}
+.stat-card {
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 16px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Add Student Form */
+.add-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+.add-form input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.add-form button {
+  background: #007bff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.add-form button:hover {
+  background: #0056b3;
+}
+
+/* Student Table */
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.students-table th,
+.students-table td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+
+/* Inputs */
+.editable-input {
+  border: none;
+  background: transparent;
+  border-bottom: 1px dashed #aaa;
+  text-align: center;
+  padding: 5px;
+  width: 100%;
+  transition: border-color 0.3s;
+}
+.editable-input:focus {
+  outline: none;
+  border-bottom: 1px solid #007bff;
+}
+
+/* Highlight animation */
+.highlight-row {
+  animation: highlightFade 1.8s ease-in-out;
+}
+@keyframes highlightFade {
+  0% { background: #c6f6d5; }
+  100% { background: transparent; }
+}
+
+/* Action buttons */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.btn-edit,
+.btn-delete {
+  border: none;
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+/* Other sections */
+.courses, .assignments, .messages, .announcements {
+  margin: 25px 0;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+.assignment-card, .message-card {
+  padding: 10px;
+  margin-bottom: 8px;
+  background: #f1f1f1;
+  border-radius: 6px;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 15px;
+  background: #222;
+  color: #fff;
+  border-radius: 8px;
+}
+/* Profile image */
+.profile-pic {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Student Table */
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.students-table th,
+.students-table td {
+  padding: 12px 15px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+}
+
+/* Editable inputs */
+.editable-input {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 6px;
+  width: 100%;
+  text-align: center;
+}
+.editable-input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0,123,255,0.4);
+}
+
+/* Highlight */
+.highlight-row {
+  animation: highlightFade 1.8s ease-in-out;
+}
+@keyframes highlightFade {
+  0% { background: #c6f6d5; }
+  100% { background: transparent; }
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-edit,
+.btn-delete {
+  border: none;
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.btn-edit {
+  background: #3498db;
+  color: #fff;
+}
+.btn-edit:hover {
+  background: #2c80b4;
+}
+
+.btn-delete {
+  background:#0056b3;
+  color: #fff;
+}
+.btn-delete:hover {
+  background:#0056b3;
+}
+

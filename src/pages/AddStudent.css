@@ -1,0 +1,62 @@
+/* Fade-in */
+.fade-in {
+  animation: fadeInUp 0.7s ease-in-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Form card container */
+.form-card-container {
+  display: flex;
+  justify-content: center;
+}
+
+/* Card styling */
+.form-card {
+  width: 100%;
+  max-width: 820px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(18, 38, 63, 0.08);
+}
+
+/* Title */
+.form-title {
+  color: #0d6efd;
+  font-weight: 700;
+}
+
+/* Button hover */
+.custom-btn {
+  transition: all 0.25s ease;
+  font-weight: 600;
+}
+.custom-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(13, 110, 253, 0.12);
+}
+
+/* Highlight animation for newly added row */
+.row-highlight {
+  animation: highlight 1.8s ease;
+}
+@keyframes highlight {
+  0% { background: rgba(198, 239, 255, 0.95); }
+  50% { background: rgba(255, 249, 196, 0.9); }
+  100% { background: transparent; }
+}
+
+/* Small responsive tweaks */
+@media (max-width: 576px) {
+  .form-card { padding: 18px; }
+  .table { font-size: 0.95rem; }
+}
